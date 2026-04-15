@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Audio Transcriber",
+  "description": "An application to transcribe audio files into timestamped, speaker-diarized Chinese text using the Gemini API.",
+  "requestFramePermissions": []
+}
